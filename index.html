@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawdy — Pet health & care log</title>
+<meta name="description" content="Meals, walks, meds, vaccines, weight and vet visits for every pet. Reliable reminders. No account. Your data stays on your phone.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --coral:#FF6F4F; --ink:#2B2420; --paper:#FFF6EE; --muted:#7A6A60; --line:#F0E0D4; --mint:#34BFA0; --sun:#FFC24B; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--paper); line-height:1.55; }
+  main { max-width: 900px; margin: 0 auto; padding: 48px 22px 70px; }
+  .hero { display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:110px; height:110px; border-radius:30px; box-shadow: 0 10px 30px rgba(255,111,79,.35); }
+  h1 { font-size: clamp(38px, 7vw, 60px); margin:0; letter-spacing:-1px; }
+  .tag { font-size: 20px; color: var(--muted); margin: 6px 0 0; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:14px; margin-top:38px; }
+  .f { background:#fff; border:1.4px solid var(--line); border-radius:22px; padding:18px; }
+  .f b { display:block; font-size:17px; margin:6px 0 4px; }
+  .f p { margin:0; color:#5b4e47; font-size:15px; }
+  .e { font-size:28px; }
+  footer { margin-top:44px; color:var(--muted); font-size:14px; display:flex; gap:18px; flex-wrap:wrap; }
+  a { color: var(--coral); }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="Pawdy icon">
+    <div>
+      <h1>Pawdy</h1>
+      <p class="tag">Your pet's health, care and daily life, in one place.</p>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="f"><span class="e">🫧</span><b>One glance, one tap</b><p>See when your pet last ate, drank, walked, went potty and took meds. Tap to log.</p></div>
+    <div class="f"><span class="e">⏰</span><b>Never miss a dose</b><p>Reliable reminders for medication, vaccines, deworming and flea treatment.</p></div>
+    <div class="f"><span class="e">🛒</span><b>Supplies that warn you</b><p>Pawdy knows how long the food and meds will last, and tells you before they run out.</p></div>
+    <div class="f"><span class="e">🩺</span><b>Ready for the vet</b><p>A clean health report, weight chart, vet visits and certificate photos.</p></div>
+    <div class="f"><span class="e">🧡</span><b>Sitter card & lost poster</b><p>One page for whoever looks after your pet, and a printable poster with a scan-to-call code.</p></div>
+    <div class="f"><span class="e">🔒</span><b>Private by design</b><p>No account, no cloud. All your pets are free. Six languages.</p></div>
+  </section>
+
+  <footer>
+    <span>© 2026 Pawdy</span>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://github.com/bouyahyaoui49/pawdy/issues">Contact</a>
+  </footer>
+</main>
+</body>
+</html>
